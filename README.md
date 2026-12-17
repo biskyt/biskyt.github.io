@@ -8,3 +8,6 @@ The personal home page of biskyt at https://biskyt.github.io/, with links to bis
 - `mypodplayer/privacy.html`: MyPodPlayer's privacy policy, at https://biskyt.github.io/mypodplayer/privacy.html. The
   Google Play listing links to it. Change its date when the app starts to use a new kind of information, permission or
   connection.
+- `medimage/privacy.html`: MedImage's privacy policy, at https://biskyt.github.io/medimage/privacy.html. The Google Play
+  listing links to it. Change its date when the app starts to use a new kind of information, permission or
+  connection.
